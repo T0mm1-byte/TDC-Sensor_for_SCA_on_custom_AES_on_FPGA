@@ -11,7 +11,10 @@ This sensor is called TDC, Time-to-Digital Converter, and it works this way: whe
 In this work (I don't know how many parts it will take) I'll try to implement a TDC sensor to recover the key from my FPGA. I will document my progress and my errors during this journey.
 
 Right now there are:
-- [part 1: first steps]()
+- [part 1: first steps](https://github.com/T0mm1-byte/TDC-Sensor_for_SCA_on_custom_AES_on_FPGA/tree/main/part_1_%3A_First_steps)
 
 My experiment setup is made of a Cmod A7-35T and a USB serial adapter. To program the FPGA I use Vivado.
 
+<img width="2560" height="1922" alt="photo_5809711775388209491_w" src="https://github.com/user-attachments/assets/e603afb0-adf3-493a-944a-032002252064" />
+
+Note: each directories will be without spaces (I'll use underscores instead) because Vivado doesn't like them.
